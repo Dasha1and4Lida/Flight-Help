@@ -1,0 +1,450 @@
+@import url('https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+ 
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #C1DFF0;
+    line-height: 1.5; 
+    font-family: "Zalando Sans Expanded", sans-serif;
+    align-items: center;
+}
+h1{
+    font-size: 120px;
+    margin: 0;
+    text-shadow: 1px 2px 0 #225a6e;
+}
+h2{
+    text-align: center;
+    font-size: 60px;
+    color: #2D848A;
+    text-shadow: 1px 2px 0 rgba(0, 0, 0, 0.30);
+}
+h3{
+    font-size: 35px;
+    margin: 0;
+}
+h4{
+    font-size: 20px;
+    margin: 0;
+}
+p{
+    font-size: 32px;
+    margin: 0;
+}
+
+/* ===== Появление при прокрутке ===== */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.reveal_visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+
+
+
+
+
+.header{
+    background-color: #3587A4;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 60px;
+    padding-right: 60px;
+    padding: 20px 60px;
+    font-size: 40px;
+    color: #C1DFF0;
+}
+#time, #data{
+    text-shadow:2px 4px 2px rgba(0, 0, 0, 0.35);
+}
+#time{
+    position: absolute;
+    left: 50%;     
+    top: 50%;
+    transform: translate(-50%, -50%); /* центрирует и по горизонтали, и по вертикали */
+}
+.header_bt_lang{
+    width: 50px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    color: #C1DFF0;
+    filter: drop-shadow(2px 4px 2px rgba(0, 0, 0, 0.35))
+
+}
+.icheader_bt_langon-btn:focus-visible {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+  }
+.header_bt_lang:hover {
+    opacity: 0.9;
+  }
+
+
+
+
+
+
+
+
+  
+
+.lang-switcher-wrapper {
+    position: relative;
+    display: inline-flex;
+    align-items: center;   /* центрирует содержимое по вертикали */
+    justify-content: center;
+    height: 50px;
+    width: 50px;
+    flex-shrink: 0;
+}
+
+.header_bt_lang {
+    display: flex;
+    align-items: center;
+    justify-content: center;  /* центрирует значок внутри кнопки */
+    height: 50px;
+    width: 50px;
+    padding: 0;
+    margin: 0;
+    line-height: 1;
+}
+
+.header_bt_lang svg {
+    display: block;   /* убирает «хвост» базовой линии */
+    width: 50px;
+    height: 50px;
+}
+
+
+/* Список языков — свои стили, независимые от .search_list */
+#langList {
+    display: none;           
+    position: absolute;
+    top: calc(100% + 8px);         /* сразу под кнопкой */
+    left: auto;
+    right: 0;                     
+    min-width: 160px;
+    max-width: calc(100% - 4px);
+    margin-right: 0;
+    padding: 8px 0;
+    list-style: none;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 2px 10px 20px rgba(55, 137, 167, 0.5);
+    z-index: 1000;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+#langList.visible {
+    display: block;           
+}
+
+#langList li {
+    padding: 10px 18px;
+    font-size: 16px;
+    color: #3587A4;
+    cursor: pointer;
+}
+
+#langList li:hover {
+    background: #e6f3ff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.search_box {
+    position: relative;   /* теперь список позиционируется отсюда */
+    max-width: 810px;     
+    width: 100%;
+    margin: 0 auto; 
+    box-sizing: border-box;
+}
+
+
+.search{
+    color: #2D848A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    margin-top: 100px;
+    text-align: center;
+    position: relative;
+    width: auto;
+}
+
+.search_input{
+    width: 810px;
+    margin-top: 70px;
+    margin-bottom: 15px;
+    padding: 20px 35px;
+    font-size: 32px;
+    border: none;
+    border-radius: 40px;
+    outline: none;
+    box-sizing: border-box;
+    box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.35);
+}
+
+.search_input::placeholder {
+    color: #7a99a5;               /* подсказка */
+    font-size: 25px;
+}
+
+.search_input:focus {
+    border-color: #3587a4;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.35);
+}
+
+/* ===== Выпадающий список ===== */
+.search_list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;             
+    background-color: #ffffff;   
+    border-radius: 14px;
+    box-shadow: 2px 10px 20px rgba(55, 137, 167, 0.5);
+    max-height: 320px;
+    max-width: 810px;
+    overflow-y: auto;
+    z-index: 100;                 /* поверх карточек и новостей */
+    text-align: left;
+}
+
+/* Пункты списка — крупный тёмный текст */
+.search_item {
+    padding: 14px 22px;
+    font-size: 20px;
+    color: #3587A4;;
+    cursor: pointer;
+    border-bottom: 1px solid #eaf2f6;
+}
+
+.search_item:last-child {
+    border-bottom: none;
+}
+
+.search_item:hover {
+    background-color: #e6f3ff;
+}
+
+.search_item_empty {
+    cursor: default;
+    color: #8aa0aa;
+}
+
+
+
+
+
+
+
+
+
+.info_title{
+    margin: 250px 0 100px 0;
+}
+/* Контейнер: размеры заранее «перевёрнутый» */
+.info_cardflight_icon-box {
+    width: 120px;      
+    height: 300px;    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;   /* чтобы flex не сжимал блок */
+    overflow: hidden;
+}
+.info_cardflight_icon{
+    transform: rotate(270deg);
+    width: 300px;
+    height: auto;
+    margin-right: 15px;
+}
+.info_cardflight{
+    color: #206279;
+    background-color: #fff;
+    margin: 70px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 30px;
+    width: 100%;
+    max-width: 1180px;
+    box-sizing: border-box;
+    box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.35);
+    
+}
+.info_cardflight_about{
+    width: 770px;
+    margin: 0;
+    overflow: hidden;          /* Обрезаем лишнее */
+    text-overflow: ellipsis;  /* Добавляем троеточие (...) если текст не влезает */
+
+}
+.info_cardflight_comment{
+    width: 360px;
+    text-align: center; 
+    padding: 0 25px;       
+    flex-shrink: 0;
+}
+.info_cardflight_about_from{
+    margin-top: 40px;
+}
+.info_cardflight_about_to{
+    margin-bottom: 40px;
+}
+.info_cardflight_comment_cause{
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+.f-number,
+.f-from,
+.f-to,
+.f-time {
+    font-weight: bold;
+}
+
+/* Цвет статуса */
+.f-status.onTime {
+    color: #30DFAF; 
+    font-weight: bold;
+}
+
+.f-status.delayed,
+.f-status.cancelled {
+    color: #DF3030;   
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.hroniki{
+    margin: 240px auto 100px auto;
+    padding: 40px 20px;
+    max-width: 1600px;
+}
+.hroniki_news{
+    background-color: #3587A4;
+    border-radius: 30px;
+    padding: 25px;
+    margin-top: 100px;
+    column-count: 2;      
+    column-gap: 25px;
+    box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.35);
+    
+}
+.hroniki_news_card{
+    height: fit-content;
+    background-color: #fff;
+    border-radius: 30px;
+    margin-bottom: 25px;
+    padding: 30px;
+    color: #206279;
+    line-height: 1.5; 
+    break-inside: avoid;    /* карточка не разрезается между колонками */
+    background: #ffffff;
+    box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.35);
+}
+.hroniki_news_card_text {
+ /* Гарантированный перенос длинных слов и ссылок */
+  white-space: normal;
+  overflow-wrap: break-word; 
+}
+.hroniki_bye{
+    width: 100%; 
+    background-color: #3587A4;
+    border-radius: 30px;
+    text-align: center;
+    margin-top: 30px;
+    color: #fff;
+    text-shadow:2px 2px 2px rgba(0, 0, 0, 0.35);
+    padding: 25px 0;
+    box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.35);
+}
+#hroniki_title2{
+    font-size: 48px;
+    padding: 0;
+    margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#aiHelperBtn {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #206279;
+    color: #fff;
+    border-radius: 40px;
+    padding: 14px 24px;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.35);
+    cursor: pointer;
+    transition: transform 0.15s;
+}
+#aiHelperBtn:hover {
+    transform: scale(1.05);
+}

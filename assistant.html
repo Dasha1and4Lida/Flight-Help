@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ИИ-помощник FlightHelp</title>
+    <link rel="stylesheet" href="styles/mainstyle.css">
+    <link rel="stylesheet" href="styles/assistantstyle.css">
+</head>
+<body>
+    <div id="headerPlaceholder"></div>
+
+    <div class="chat-header-controls">
+        <a href="javascript:history.back()" class="btn-back-chat">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" height="24px" width="24px" fill="#206279">
+                    <path d="M11.96,21.39l10,10L20,33.33L6.67,20L20,6.67l1.96,1.94l-10,10H33.33v2.78H11.96Z"/>
+                </svg>
+            <span>Назад</span>
+        </a>
+    </div>
+
+
+    <div class="chat">
+        <div class="chat_window" id="chatWindow"></div>
+
+        <div class="chat_quick" id="chatQuick"></div>
+
+        <div class="chat_input-row">
+            <input type="text" id="chatInput" placeholder="Напишите вопрос...">
+            <button id="chatSend">➤</button>
+        </div>
+    </div>
+
+    <script src="header.js"></script>
+    <script src="index.js"></script>
+    <script src="assistant.js"></script>
+</body>
+</html>

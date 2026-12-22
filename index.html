@@ -1,0 +1,48 @@
+<!DOCTYPE html lang="ru">
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlightHelp</title>
+    <link rel="stylesheet" href="styles/mainstyle.css">
+</head>
+<body>
+    
+    <div id="headerPlaceholder"></div>
+
+ 
+    <div class="search">
+         <h1>FlightHelp</h1>
+         <h4 class="search_title_text" data-i18n="subtitle">Помощь на высоте</h4>  
+
+        <div class="search_box">
+            <input class="search_input" type="text" id="flightSearch"
+               placeholder="Введите номер рейса" autocomplete="off" data-i18n-placeholder="placeholder">
+            <ul id="flightList" class="search_list"></ul>
+        </div>
+
+        <h4 class="search_text" data-i18n="search_hint">Введите номер, чтобы узнать время вылета, статус и выход на посадку</h4>
+    </div>
+
+    <div class="info">
+        <h2 class="info_title" data-i18n="info_title">Информация о рейсах</h2>
+        <div id="flightCards"></div>
+    </div>
+
+    <div class="hroniki">
+            <h2 class="hroniki_title" data-i18n="hroniki_title">Хроника полётов:</h2>
+            <h2 id="hroniki_title2" data-i18n="hroniki_title2">события на аэродроме и в небе</h2>
+
+            <div class="hroniki_news" id="hronikiNews"></div>
+
+            <div class="hroniki_bye">
+                <p class="hroniki_bye_text" data-i18n="bye_1">На этом пока всё.</p>
+                <p class="hroniki_bye_text2" data-i18n="bye_2">Хорошего полёта!</p>
+            </div>
+    </div>
+
+    
+    <script src="header.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

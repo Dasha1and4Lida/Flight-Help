@@ -1,0 +1,213 @@
+@import url(mainstyle.css);
+
+
+
+.secondscreen{
+    display: flex;
+    flex-direction: column;
+    margin-top: 70px;
+}
+
+
+
+.infoflight{
+    display: flex;
+    margin: 70px auto;
+    gap: 115px;
+}
+.infoflight_way_header_flight,
+.infoflight_discription_schedule_header,
+.infoflight_discription_status_inair,
+.infoflight_discription_schedule_flight_from_time,
+.infoflight_discription_schedule_flight_to_time{
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+.infoflight_way{ 
+    background-color: #3587A4;
+    max-width: 780px;
+    max-height: 390px;
+    border-radius: 30px;
+    color:#fff;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.35);
+
+}
+.infoflight_way_track{
+    width: 730px;
+    height: 110px;
+    padding: 25px 0;
+}
+.infoflight_way_header{
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+}
+.infoflight_way_header_airport{
+    color: #C3DAE5;
+}
+.infoflight_way_info{
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+}
+.infoflight_way_info_to{
+    text-align: right;
+}
+.infoflight_way_info_from_abvairport{
+    font-size: 48px;
+    font-weight: bold;
+}
+.infoflight_way_info_from_city{
+    font-size: 24px;
+    font-weight: 600;
+}
+.infoflight_way_info_from_airport{
+    font-size: 20px;
+    color: #C3DAE5;
+}
+
+
+
+
+
+
+
+
+.infoflight_discription{
+    max-width: 800px;
+    min-width: 370px;
+    
+}
+.infoflight_discription_status{
+    background-color: #fff;
+    border-radius: 30px;
+    color: #206279;
+    padding: 25px;
+    box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.35);
+}
+.infoflight_discription_status_header{
+    display: flex;
+    justify-content: space-between;
+}
+.infoflight_discription_status_inair{
+    color: #175846;
+    background-color: #DDF5EC;
+    border-radius: 40px;
+    font-size: 28px;
+    padding: 10px 20px;
+    box-shadow: 1px 4px 2px rgba(80, 80, 80, 0.35);
+}
+.infoflight_discription_status_uodate{
+    font-size: 20px;
+}
+.infoflight_discription_status_comment{
+    font-size: 30px;
+    padding: 20px 0 0 0;
+}
+.infoflight_discription_status_inair::before {
+    content: '·';
+    margin-right: 6px;
+}
+.infoflight_discription_status_inair.onTime {
+    background-color: #DDF5EC;
+    color: #175846;
+}
+.infoflight_discription_status_inair.delayed {
+    background-color: #FFF3DA;
+    color: #8A6D1F;
+}
+.infoflight_discription_status_inair.cancelled {
+    background-color: #FBE0E0;
+    color: #A33B3B;
+}
+
+
+
+
+
+
+
+
+.infoflight_discription_schedule{
+    background-color: #fff;
+    border-radius: 30px;
+    color: #206279;
+    margin-top: 35px;
+    padding: 25px;
+    box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.35);
+}
+.infoflight_discription_schedule_header{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.infoflight_discription_schedule_line{
+    margin: 25px 0;
+}
+.infoflight_discription_schedule_flight{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.infoflight_discription_schedule_flight_to{
+    text-align: left;
+}
+.infoflight_discription_schedule_flight_from_text,
+.infoflight_discription_schedule_flight_to_text{
+    font-size: 24px;
+}
+.infoflight_discription_schedule_flight_from_airport,
+.infoflight_discription_schedule_flight_to_airport{
+    font-size: 26px;
+}
+.infoflight_discription_schedule_flight_from_localtime,
+.infoflight_discription_schedule_flight_to_localtime{
+    font-size: 18px;
+    margin-top: 20px;
+}
+.infoflight_discription_schedule_flight_to_localtime,
+.infoflight_discription_schedule_flight_from_localtime{
+    display: flex;
+    align-content: center;
+    gap:5px
+}
+
+
+
+
+
+
+
+
+
+.bt_back_main{
+    margin: auto;
+    border-radius: 30px;
+    border: none;
+    background-color: #fff;
+    color: #206279;
+    padding: 30px 73px;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 100px;
+    cursor: pointer;
+    filter: drop-shadow(2px 4px 2px rgba(0, 0, 0, 0.35))
+}
+.bt_back_main:hover{
+    background-color: #f7f7f7;
+}
+.bt_back_main:active{
+    background-color: #ebebeb;
+}
+.bt_back_main-link {
+    text-decoration: none;
+    align-self: center;
+}
