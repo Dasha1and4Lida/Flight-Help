@@ -1,6 +1,5 @@
 @import url(mainstyle.css);
 
-
 /* ===== Плавное появление сообщений ===== */
 @keyframes msg_in {
     from {
@@ -15,7 +14,6 @@
 .chat_msg {
     animation: msg_in 0.35s ease forwards;
 }
-
 
 .chat_msg_bot.typing {
     color: #8fb8c9;
@@ -39,14 +37,6 @@
     0%, 60%, 100% { transform: translateY(0); opacity: 0.5; }
     30% { transform: translateY(-4px); opacity: 1; }
 }
-
-
-
-
-
-
-
-
 
 .chat {
     width: 700px;
@@ -132,15 +122,6 @@
     box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.35);
 }
 
-
-
-
-
-
-
-
-
-
 .chat-header-controls {
     margin-bottom: 15px;
 }
@@ -159,9 +140,101 @@
     font-weight: 600;
     transition: background-color 0.2s;
     box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.35);
+    cursor: pointer;
 }
-
 .btn-back-chat:hover {
     background-color: #ebebeb;
-    box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.35);
+}
+
+/* ===== МОБИЛЬНАЯ ВЁРСТКА ЧАТА ===== */
+@media (max-width: 768px) {
+
+    .chat-overlay {
+        padding: 0;
+        background: #C1DFF0;
+    }
+
+    .chat-overlay .chat-box {
+        width: 100%;
+        max-width: none;
+        height: 100%;
+        border-radius: 0;
+        background: #C1DFF0;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .chat-header-controls {
+        margin-bottom: 0;
+        flex-shrink: 0;
+    }
+
+    .btn-back-chat {
+        margin: 12px 0 0 12px;
+        background-color: #fff;
+        padding: 8px 14px;
+        font-size: 15px;
+    }
+
+    .chat {
+        width: 100%;
+        margin: 0;
+        padding: 12px;
+        gap: 10px;
+        flex: 1;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .chat_window {
+        flex: 1;
+        height: auto;
+        min-height: 0;
+        border-radius: 20px;
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .chat_msg {
+        font-size: 15px;
+        max-width: 88%;
+        padding: 10px 14px;
+        border-radius: 16px;
+    }
+
+    .chat_quick {
+        gap: 8px;
+        flex-shrink: 0;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        padding-bottom: 4px;
+    }
+
+    .chat_quick button {
+        flex: 0 0 auto;
+        font-size: 14px;
+        padding: 8px 14px;
+        border-width: 1.5px;
+        white-space: nowrap;
+    }
+
+    .chat_input-row {
+        gap: 8px;
+        flex-shrink: 0;
+    }
+
+    #chatInput {
+        font-size: 16px;
+        padding: 12px 16px;
+        border-width: 1.5px;
+        box-shadow: none;
+    }
+
+    #chatSend {
+        width: 50px;
+        font-size: 20px;
+        box-shadow: none;
+    }
 }
