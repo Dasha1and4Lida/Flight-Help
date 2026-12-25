@@ -4,12 +4,16 @@
     display: flex;
     flex-direction: column;
     margin-top: 70px;
+    align-items: center;
 }
 
 .infoflight{
     display: flex;
+    flex-direction: column;
+    gap: 30px;
     margin: 70px auto;
-    gap: 115px;
+    width: 100%;
+    max-width: 780px;
 }
 .infoflight_way_header_flight,
 .infoflight_discription_schedule_header,
@@ -21,8 +25,8 @@
 
 .infoflight_way{ 
     background-color: #3587A4;
+    width: 100%;
     max-width: 780px;
-    max-height: 390px;
     border-radius: 30px;
     color:#fff;
     display: flex;
@@ -30,7 +34,7 @@
     box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.35);
 }
 .infoflight_way_track{
-    width: 730px;
+    width: 100%;
     height: 110px;
     padding: 25px 0;
 }
@@ -64,8 +68,9 @@
 }
 
 .infoflight_discription{
-    max-width: 800px;
-    min-width: 370px;
+    width: 100%;
+    max-width: 780px;
+    min-width: 0;
 }
 .infoflight_discription_status{
     background-color: #fff;
@@ -124,6 +129,7 @@
 }
 .infoflight_discription_schedule_line{
     margin: 25px 0;
+    max-width: 100%;
 }
 .infoflight_discription_schedule_flight{
     display: flex;
@@ -191,10 +197,8 @@
     }
 
     .infoflight {
-        flex-direction: column;
         gap: 20px;
         margin: 20px 0 30px 0;
-        width: 100%;
     }
 
     .infoflight_way {
@@ -231,7 +235,6 @@
 
     .infoflight_discription {
         max-width: none;
-        min-width: 0;
         width: 100%;
     }
 
