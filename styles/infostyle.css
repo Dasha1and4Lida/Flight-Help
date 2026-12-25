@@ -208,7 +208,7 @@
 
 .track-plane svg {
     display: block;
-    transform: rotate(-8deg);
+    transform: rotate(90deg);
 }
 
 @keyframes plane-fly {
