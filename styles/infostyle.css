@@ -1,14 +1,10 @@
 @import url(mainstyle.css);
 
-
-
 .secondscreen{
     display: flex;
     flex-direction: column;
     margin-top: 70px;
 }
-
-
 
 .infoflight{
     display: flex;
@@ -23,12 +19,6 @@
     font-weight: bold;
 }
 
-
-
-
-
-
-
 .infoflight_way{ 
     background-color: #3587A4;
     max-width: 780px;
@@ -38,7 +28,6 @@
     display: flex;
     flex-direction: column;
     box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.35);
-
 }
 .infoflight_way_track{
     width: 730px;
@@ -74,17 +63,9 @@
     color: #C3DAE5;
 }
 
-
-
-
-
-
-
-
 .infoflight_discription{
     max-width: 800px;
     min-width: 370px;
-    
 }
 .infoflight_discription_status{
     background-color: #fff;
@@ -129,13 +110,6 @@
     color: #A33B3B;
 }
 
-
-
-
-
-
-
-
 .infoflight_discription_schedule{
     background-color: #fff;
     border-radius: 30px;
@@ -147,7 +121,6 @@
 .infoflight_discription_schedule_header{
     display: flex;
     justify-content: space-between;
-    
 }
 .infoflight_discription_schedule_line{
     margin: 25px 0;
@@ -155,7 +128,6 @@
 .infoflight_discription_schedule_flight{
     display: flex;
     justify-content: space-between;
-    
 }
 .infoflight_discription_schedule_flight_to{
     text-align: left;
@@ -180,14 +152,6 @@
     gap:5px
 }
 
-
-
-
-
-
-
-
-
 .bt_back_main{
     margin: auto;
     border-radius: 30px;
@@ -210,4 +174,142 @@
 .bt_back_main-link {
     text-decoration: none;
     align-self: center;
+}
+
+/* ===== МОБИЛЬНАЯ ВЁРСТКА СТРАНИЦЫ РЕЙСА ===== */
+@media (max-width: 768px) {
+
+    .secondscreen {
+        margin-top: 20px;
+        padding: 0 12px;
+        width: 100%;
+    }
+
+    .title_infoflight {
+        font-size: 26px;
+        margin: 10px 0 20px 0;
+    }
+
+    .infoflight {
+        flex-direction: column;
+        gap: 20px;
+        margin: 20px 0 30px 0;
+        width: 100%;
+    }
+
+    .infoflight_way {
+        max-width: none;
+        max-height: none;
+        width: 100%;
+        border-radius: 20px;
+    }
+
+    .infoflight_way_track {
+        width: 100%;
+        height: 60px;
+        padding: 15px 0;
+    }
+
+    .infoflight_way_header {
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    .infoflight_way_info {
+        padding: 15px;
+    }
+
+    .infoflight_way_info_from_abvairport {
+        font-size: 32px;
+    }
+    .infoflight_way_info_from_city {
+        font-size: 18px;
+    }
+    .infoflight_way_info_from_airport {
+        font-size: 15px;
+    }
+
+    .infoflight_discription {
+        max-width: none;
+        min-width: 0;
+        width: 100%;
+    }
+
+    .infoflight_discription_status {
+        padding: 16px;
+        border-radius: 20px;
+    }
+
+    .infoflight_discription_status_header {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .infoflight_discription_status_inair {
+        font-size: 20px;
+        padding: 8px 14px;
+        align-self: flex-start;
+    }
+
+    .infoflight_discription_status_uodate {
+        font-size: 14px;
+    }
+
+    .infoflight_discription_status_comment {
+        font-size: 18px;
+        padding-top: 12px;
+    }
+
+    .infoflight_discription_schedule {
+        padding: 16px;
+        border-radius: 20px;
+        margin-top: 16px;
+    }
+
+    .infoflight_discription_schedule_header {
+        flex-direction: column;
+        gap: 6px;
+        font-size: 14px;
+    }
+
+    .infoflight_discription_schedule_line {
+        margin: 14px 0;
+        max-width: 100%;
+    }
+
+    .infoflight_discription_schedule_flight {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .infoflight_discription_schedule_flight_to {
+        text-align: left;
+    }
+
+    .infoflight_discription_schedule_flight_from_text,
+    .infoflight_discription_schedule_flight_to_text {
+        font-size: 16px;
+    }
+
+    .infoflight_discription_schedule_flight_from_time,
+    .infoflight_discription_schedule_flight_to_time {
+        font-size: 24px;
+    }
+
+    .infoflight_discription_schedule_flight_from_airport,
+    .infoflight_discription_schedule_flight_to_airport {
+        font-size: 18px;
+    }
+
+    .infoflight_discription_schedule_flight_from_localtime,
+    .infoflight_discription_schedule_flight_to_localtime {
+        font-size: 14px;
+        margin-top: 8px;
+    }
+
+    .bt_back_main {
+        padding: 16px 24px;
+        font-size: 20px;
+        margin-bottom: 40px;
+    }
 }
