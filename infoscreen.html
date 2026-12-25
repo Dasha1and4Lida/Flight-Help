@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Информация о рейсе</title>
     <link rel="stylesheet" href="styles/infostyle.css">
+    <link rel="stylesheet" href="styles/mainstyle.css">
 </head>
 <body>
     <div id="headerPlaceholder"></div>
@@ -12,14 +13,12 @@
         
         <h2 class="title_infoflight" id="card_title">Информация о рейсе SU 111</h2>
 
-
         <div class="infoflight">
 
                 <div class="infoflight_way">
                     <div class="infoflight_way_header">
                         <p class="infoflight_way_header_flight" id="card_number">SU 111</p>
                         <p class="infoflight_way_header_airport" id="card_airline">Аэрофлот</p>
-
                     </div>
                     <div class="infoflight_way_track"></div>
                     <div class="infoflight_way_info">
@@ -27,16 +26,13 @@
                             <p class="infoflight_way_info_from_abvairport" id="card_from_code">SVO</p>
                             <p class="infoflight_way_info_from_city" id="card_from">Москва</p>
                             <p class="infoflight_way_info_from_airport" id="card_from_airport">Шереметьево</p>
-
                         </div>
                         <div class="infoflight_way_info_to">
                             <p class="infoflight_way_info_from_abvairport" id="card_to_code">LED</p>
                             <p class="infoflight_way_info_from_city" id="card_to">Санкт-Петербург</p>
                             <p class="infoflight_way_info_from_airport" id="card_to_airport">Пулково</p>
                         </div>
-                      
                     </div>
-
                 </div>
 
                 <div class="infoflight_discription">
@@ -78,13 +74,9 @@
                             5.31T36.67,20t-1.31,6.47t-3.58,5.31t-5.31,3.58T20,36.67ZM20,20Zm0,13.89q5.74,0 9.81-4.08T33.89,20t-4.08-9.81T20,6.11t-9.81,
                             4.08T6.11,20t4.08,9.81T20,33.89Z"/></svg><span id="card_to_utc"> Местное время: UTC+3</span></p>
                                 </div>
-                                
                         </div>
-    
                     </div>
-
                 </div>
-                
         </div>
         <a href="index.html" class="bt_back_main-link">
             <button class="bt_back_main">
@@ -94,16 +86,28 @@
                 <span class="btn-text" data-i18n="back_btn"> Проверить другой рейс</span>
             </button>
         </a>
-        
     </div>
-    
 
+    <!-- ===== КНОПКА И ОКНО ПОМОЩНИКА ===== -->
+    <a id="aiHelperBtn" href="#">Помощник</a>
 
-
-
-
+    <div class="chat-overlay" id="chatOverlay">
+        <div class="chat-box">
+            <div class="chat-header">
+                <span>ИИ-помощник FlightHelp</span>
+                <button class="btn-back-chat" id="chatClose">✕</button>
+            </div>
+            <div class="chat-messages" id="chatWindow"></div>
+            <div class="chat-quick" id="chatQuick"></div>
+            <div class="chat-input-row">
+                <input id="chatInput" type="text" placeholder="Напишите вопрос..." autocomplete="off">
+                <button id="chatSend">→</button>
+            </div>
+        </div>
+    </div>
 
     <script src="header.js"></script>
     <script src="index.js"></script>
+    <script src="assistant.js"></script>
 </body>
 </html>

@@ -141,3 +141,23 @@ function updateBackBtn() {
     if (backBtn) backBtn.textContent = CHAT_I18N[chatLang()].back;
 }
 updateBackBtn();
+const chatOverlay = document.getElementById('chatOverlay');
+const aiBtn = document.getElementById('aiHelperBtn');
+const chatClose = document.getElementById('chatClose');
+
+if (aiBtn && chatOverlay) {
+    aiBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        chatOverlay.classList.add('visible');
+    });
+}
+if (chatClose && chatOverlay) {
+    chatClose.addEventListener('click', () => {
+        chatOverlay.classList.remove('visible');
+    });
+}
+if (chatOverlay) {
+    chatOverlay.addEventListener('click', (e) => {
+        if (e.target === chatOverlay) chatOverlay.classList.remove('visible');
+    });
+}
