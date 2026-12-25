@@ -1,6 +1,9 @@
+import os
 import sqlite3
 
-conn = sqlite3.connect("flighthelp.db")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DB_PATH = os.path.join(BASE_DIR, "flighthelp.db")
+conn = sqlite3.connect(DB_PATH)
 cur = conn.cursor()
 
 cur.executescript("""
