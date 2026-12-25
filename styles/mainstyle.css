@@ -448,3 +448,124 @@ p{
 #aiHelperBtn:hover {
     transform: scale(1.05);
 }
+
+/* ===== МОБИЛЬНАЯ ВЁРСТКА ===== */
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 56px;
+    }
+    h2 {
+        font-size: 32px;
+    }
+    h3 {
+        font-size: 24px;
+    }
+    h4 {
+        font-size: 16px;
+    }
+    p {
+        font-size: 18px;
+    }
+
+    .header {
+        padding: 14px 20px;
+        font-size: 24px;
+    }
+    #time {
+        font-size: 24px;
+    }
+
+    .search {
+        margin-top: 50px;
+        padding: 0 16px;
+    }
+    .search_input {
+        width: 100%;
+        margin-top: 30px;
+        padding: 16px 24px;
+        font-size: 22px;
+    }
+    .search_input::placeholder {
+        font-size: 18px;
+    }
+    .search_box {
+        max-width: 100%;
+    }
+    .search_list {
+        max-width: 100%;
+    }
+
+    .info_title {
+        margin: 80px 0 40px 0;
+    }
+    .info_cardflight {
+        flex-direction: column;
+        align-items: flex-start;
+        margin: 30px 12px;
+        padding: 20px;
+        border-radius: 20px;
+        width: auto;
+    }
+    .info_cardflight_icon-box {
+        width: 100%;
+        height: 80px;
+        justify-content: flex-start;
+    }
+    .info_cardflight_icon {
+        transform: rotate(0deg);
+        width: 160px;
+        margin-right: 0;
+    }
+    .info_cardflight_about {
+        width: 100%;
+        overflow: visible;
+    }
+    .info_cardflight_about_from {
+        margin-top: 20px;
+    }
+    .info_cardflight_about_to {
+        margin-bottom: 20px;
+    }
+    .info_cardflight_line {
+        display: none;
+    }
+    .info_cardflight_comment {
+        width: 100%;
+        padding: 10px 0 0 0;
+        text-align: left;
+    }
+    .info_cardflight_comment_cause {
+        font-size: 16px;
+        margin-top: 10px;
+    }
+
+    .hroniki {
+        margin: 80px auto 40px auto;
+        padding: 16px;
+    }
+    .hroniki_news {
+        column-count: 1;
+        padding: 16px;
+        margin-top: 40px;
+        border-radius: 20px;
+    }
+    .hroniki_news_card {
+        padding: 20px;
+        border-radius: 20px;
+        margin-bottom: 16px;
+    }
+    .hroniki_bye {
+        padding: 16px 0;
+    }
+    #hroniki_title2 {
+        font-size: 24px;
+    }
+
+    #aiHelperBtn {
+        right: 12px;
+        bottom: 12px;
+        padding: 10px 16px;
+        font-size: 16px;
+    }
+}
